@@ -1,0 +1,6 @@
+{
+  "name": "Document-to-Execution",
+  "description": "Turn any PDF into structured summaries, tasks synced to Google Sheets, calendar reminders, Gmail drafts, and Telegram alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
